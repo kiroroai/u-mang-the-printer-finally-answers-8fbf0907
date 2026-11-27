@@ -9,8 +9,8 @@ randomness, no network, no input read from anywhere.
 import os
 
 LINE = (
-    "The jam is not in the printer. It is in the 200-page deck nobody "
-    "will read, which I have now printed twice, single-sided, out of spite."
+    "The jam is not in me. It is in the 200-page deck nobody will read, "
+    "which I have printed twice, single-sided, out of spite."
 )
 
 
